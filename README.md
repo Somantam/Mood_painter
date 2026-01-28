@@ -1,10 +1,11 @@
-# AI Music Mood Painter (Multimedia Emotion System)
+# AI-4-Creativity-Project-Template (25/26)
 
-**Student Name:** Soman Tamang
-**Student Number:** 2320332
-**Date:** 27 Jan 2026
-**Link to Project Video:** [Insert Link Here]
 
+
+## Student name: Soman Tamang
+## Student number: 2320332
+## Project title: AI Music Mood Painter (Multimedia Emotion System)
+## Link to project video recording: https://drive.google.com/file/d/1H42OGZxyug_O0nFoGECokJHDiYN_S3F1/view
 ## 🎨 Project Overview
 The **AI Music Mood Painter** is a desktop application that translates human emotions into a synchronized audiovisual experience.
 
