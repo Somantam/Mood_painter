@@ -1,0 +1,6 @@
+numpy
+scikit-learn
+pygame
+midiutil
+gensim
+pyaudio
